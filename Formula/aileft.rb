@@ -1,8 +1,8 @@
 class Aileft < Formula
   desc "Tiny CLI showing weekly and 5h quota % left for codex and agy"
   homepage "https://github.com/eduardomazevedo/aileft"
-  url "https://github.com/eduardomazevedo/aileft/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "8f18aef8dd711bc6a09fba53f31fe6d1fb49c5a107993f33f3f7f6ec5e2ea379"
+  url "https://github.com/eduardomazevedo/aileft/archive/refs/tags/v0.1.2.tar.gz"
+  sha256 "0a6551c3ea0773a07ef9dd1e96c8d21477b1090a90c28f1fed757c514f566800"
   license "MIT"
 
   depends_on "openssl@3"
